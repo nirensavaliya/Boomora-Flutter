@@ -1,0 +1,72 @@
+name: boomora
+description: "Boomora Flutter app"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  get: ^4.6.6
+  gap: ^3.0.1
+  intl: any
+  dio: ^5.7.0
+  http: ^1.2.2
+  cookie_jar: ^4.0.8
+  dio_cookie_manager: ^3.1.1
+  fluttertoast: ^10.0.2
+  url_launcher: ^6.3.0
+  flutter_easyloading: ^3.0.5
+  get_storage: ^2.1.1
+  permission_handler: ^12.0.1
+  flutter_otp_text_field: ^1.5.1+1
+  sms_autofill: ^2.3.0
+  otp_pin_field: ^1.4.1
+  pinput: ^6.0.1
+  lottie: ^3.3.0
+  package_info_plus: ^9.0.1
+  crypto: ^3.0.6
+  path: ^1.9.0
+  telephony_info_plus: ^0.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.1
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/app_icon_foreground.png"
+  adaptive_icon_background: "#040A26"
+  adaptive_icon_foreground: "assets/images/app_icon_foreground.png"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/fonts/
+    - assets/lottie/
+
+  fonts:
+    - family: Inter_Bold
+      fonts:
+        - asset: assets/fonts/Inter_Bold.ttf
+    - family: Inter_SemiBold
+      fonts:
+        - asset: assets/fonts/Inter_SemiBold.ttf
+    - family: Inter_Medium
+      fonts:
+        - asset: assets/fonts/Inter_Medium.ttf
+    - family: Inter_Regular
+      fonts:
+        - asset: assets/fonts/Inter_Regular.ttf
+    - family: Inter_Light
+      fonts:
+        - asset: assets/fonts/Inter_Light.ttf
